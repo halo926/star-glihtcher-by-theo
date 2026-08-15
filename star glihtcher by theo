@@ -1,0 +1,115 @@
+--[[
+	WARNING: Heads up! This script has not been verified by ScriptBlox. Use at your own risk!
+]]
+
+function notify(text,dur)
+local Notify=game:GetService("StarterGui")
+Notify:SetCore("SendNotification",{
+Title="From Theo";
+Duration=5 or dur,
+Text=text})
+end
+
+local angles=CFrame.fromEulerAngles 
+local Global=(getgenv and getgenv()) or shared
+Global.Config={
+["Permadeath"]=true,
+-- Self explanatory(Replicatesignal)
+["SmoothCamera"]=false, 
+-- Self explanatory
+["PreloadAnimation"]=false,
+-- Set this to true if your executor supports Replicatesignal(most support)
+["Refit"]=true, 
+-- Refit if Hats Fall Off(uses Replicatesignal)
+["Breakjoints"]=3,
+--1 - Breakjoint+Health(most support)
+--2 - Health Or Breakjoint
+--3 - Breakjoints
+--4 - ServerBreakJoints
+["RespawnTp"]=1, 
+--0 stay at spawn
+--1 - random tp close
+--2 - behind char
+--3 - hidebody(no need to set to 3, script automatically hides it)
+["Placeholder"]=false, 
+-- If you wanna display the missing parts
+
+
+--// Custom Rigs
+["UseCustomRigs"]=false,
+-- Basically, you add your own rigs so the glitcher can support it, pretty cool right?
+["CRigs"]={
+  ["LArm"]={
+    --//Follow this pattern 
+   -- {AccName="ACTUALCCESSORYNAME" ,Angles=angles(X,Y,Z)} 
+   {
+     AccName="Accessory (LArmNoob)",Angles=angles(0,0,80.05)
+   },
+  },
+  ["RArm"]={
+    --//Follow this pattern 
+   -- {AccName="ACTUALCCESSORYNAME" ,Angles=angles(X,Y,Z)} 
+    {
+     AccName="Accessory (RArmNoob)",Angles=angles(0,0,80.05)
+   },
+  },
+  ["LLeg"]={
+    --//Follow this pattern 
+   -- {AccName="ACTUALCCESSORYNAME" ,Angles=angles(X,Y,Z)} 
+    {
+     AccName="Accessory (LLegNoob)",Angles=angles(0,0,80.09)
+   },
+  },
+  ["RLeg"]={
+    --//Follow this pattern 
+   -- {AccName="ACTUALCCESSORYNAME" ,Angles=angles(X,Y,Z)} 
+   {
+     AccName="Accessory (RLegNoob)",Angles=angles(0,0,80.09)
+   },
+  },
+  ["Torso"]={
+    --//Follow this pattern 
+   -- {AccName="ACTUALCCESSORYNAME" ,Angles=angles(X,Y,Z)} 
+  {
+     AccName="Accessory (TorsoNoob)",Angles=angles(0,0,0)
+   },
+  },
+
+},
+}
+
+loadstring(game:HttpGet("https://raw.githubusercontent.com/Solary-3/Scripts/refs/heads/main/74f5d16c193b05bb.lua"))()
+print([[
+-- Current Rigs
+-- Noob Rig 15592798091,5316479641,5316539421,5268602207,5316549755,95290698984301,108186273151388,72292903231768,84451219120140,139904067056008,119927239686827
+
+-- White Rig 91118300743511,88245158514202,77645930521012,129918670841083,5316479641,5316539421,5268602207,5316549755,12723002425,82942681251131,140395948277978,102599402682100,90960046381276,128948172708607
+
+-- Black Rig 110134185593043,5316479641,5316539421,5268602207,5316549755,131385506535381,85392395166623,129462518582032,138364679836274,12850150835,106249329428811
+--// Current Modes and Keybinds(Numbers And Letter)
+Auxno - 1
+Malice - 1 + M(Defaut upon load)
+Niscisnya - 2 
+Vibrance - 2 + M 
+Mayhem - 3 
+Scourge - 3 + M
+Gaia - 4 
+Chromatic - 5 
+Censored - 5 + M 
+Archangel - 6
+Vanguard - 6 + M
+Aegleseeker - 7
+Eulogy - 8 
+Anarchus - 9
+
+G - Toggle UI Visibility 
+F - Toggle Overhead Text
+]])
+setclipboard("110134185593043,5316479641,5316539421,5268602207,5316549755,131385506535381,85392395166623,129462518582032,138364679836274,12850150835,106249329428811")
+task.wait(.5)
+setclipboard("91118300743511,88245158514202,77645930521012,129918670841083,5316479641,5316539421,5268602207,5316549755,12723002425,82942681251131,140395948277978,102599402682100,90960046381276,128948172708607")
+task.wait(.5)
+setclipboard("15592798091,5316479641,5316539421,5268602207,5316549755,95290698984301,108186273151388,72292903231768,84451219120140,139904067056008,119927239686827")
+task.wait(.5)
+
+notify("rigs copied to clipboard and check console too")
